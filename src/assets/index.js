@@ -39,14 +39,17 @@ import threejs from "./tech/threejs.svg";
 // ==========================================================================
 // COMPANY LOGOS
 // ==========================================================================
-import meta from "./company/meta.png";
-import shopify from "./company/shopify.png";
-import starbucks from "./company/starbucks.png";
-import tesla from "./company/tesla.png";
+import andela from "./company/ANDELA.png";
+import safaricom from "./company/SAFARICOM.png";
+import cellulant from "./company/Cellulant.png";
+import twiga from "./company/Twiga.png";
 
 // ==========================================================================
-// PROJECT IMAGES
+// TESTIMONIAL IMAGES
 // ==========================================================================
+import peter from "./Testimonials/Peter.png";
+import james from "./Testimonials/James.png";
+import reyford from "./Testimonials/Reyford.png";
 import election from "./election.png";
 import Image from "./Image.png";
 import tripguide from "./tripguide.png";
@@ -83,11 +86,16 @@ export {
   threejs,
   
   // Company Logos
-  meta,
-  shopify,
-  starbucks,
-  tesla,
+  andela,
+  safaricom,
+  cellulant,
+  twiga,
   
+  // Testimonial Images
+  peter,
+  james,
+  reyford,
+
   // Project Images
   election,
   Image,
